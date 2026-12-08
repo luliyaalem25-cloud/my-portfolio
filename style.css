@@ -1,0 +1,395 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+    color: #252525;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+header {
+    background-color: #EEEEEE;
+    padding: 90px 8%;
+    text-align: left;
+    position: relative;
+}
+
+header::after {
+    content: "CREATIVE PORTFOLIO";
+    position: absolute;
+    right: 7%;
+    top: 35px;
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #888888;
+}
+
+header h1 {
+    font-size: clamp(40px, 7vw, 85px);
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -4px;
+    max-width: 800px;
+}
+
+header h2 {
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+header p {
+    font-size: 18px;
+    color: #666666;
+    margin-top: 12px;
+}
+
+header img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 7px solid #FFFFFF;
+    margin: 30px 0;
+    transition: transform 0.4s ease;
+}
+
+header img:hover {
+    transform: rotate(-5deg) scale(1.05);
+}
+
+nav {
+    background-color: #252525;
+    padding: 22px 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 0 14px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #AFA7F5;
+}
+
+h1, h2, h3 {
+    color: #252525;
+}
+
+h2 {
+    font-size: 32px;
+    margin-top: 45px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666666;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+body > h1,
+body > h2,
+body > h3,
+body > p,
+body > ul,
+body > ol,
+body > blockquote,
+body > form,
+body > figure {
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body > h1,
+body > h2,
+body > h3,
+body > p,
+body > ul,
+body > ol,
+body > blockquote {
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+a {
+    color: #526BFF;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #252525;
+}
+
+button {
+    background-color: #252525;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #526BFF;
+    transform: translateY(-3px);
+}
+
+ul, ol {
+    margin-top: 15px;
+    margin-bottom: 25px;
+    padding-left: 55px;
+}
+
+li {
+    color: #666666;
+    margin-bottom: 10px;
+}
+
+blockquote {
+    background-color: #EEEEEE;
+    border-left: 6px solid #526BFF;
+    padding: 30px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    font-size: 19px;
+    font-style: italic;
+    color: #444444;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #DDDDDD;
+    margin: 40px auto;
+    max-width: 1050px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+video {
+    display: block;
+    max-width: 90%;
+    margin: 30px auto;
+    border-radius: 12px;
+}
+
+audio {
+    display: block;
+    margin: 25px auto;
+}
+
+
+form {
+    max-width: 900px;
+    background-color: #F5F5F5;
+    padding: 35px;
+    margin: 30px auto;
+    border-radius: 12px;
+}
+
+fieldset {
+    border: 1px solid #CCCCCC;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 5px 12px;
+}
+
+label {
+    color: #444444;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    font-size: 15px;
+}
+
+input[type="radio"],
+input[type="checkbox"],
+input[type="color"],
+input[type="range"] {
+    width: auto;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #526BFF;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+footer {
+    background-color: #252525;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 70px;
+}
+
+footer p {
+    color: #FFFFFF;
+    margin: 0;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 70px 25px;
+    }
+
+    header h1 {
+        font-size: 43px;
+        letter-spacing: -2px;
+    }
+
+    header::after {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    form {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    body > h1,
+    body > h2,
+    body > h3,
+    body > p,
+    body > ul,
+    body > ol,
+    body > blockquote {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+a.button-link {
+    display: inline-block !important;
+    background: #252525 !important;
+    color: #FFFFFF !important;
+    padding: 15px 30px;
+    margin: 15px 10px 15px 0;
+    border: 2px solid #252525;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+a.button-link:hover {
+    background: #526BFF !important;
+    color: #FFFFFF !important;
+    border-color: #526BFF;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(82, 107, 255, 0.25);
+}
+
+a.button-link.secondary {
+    background: transparent !important;
+    color: #252525 !important;
+}
+
+a.button-link.secondary:hover {
+    background: #252525 !important;
+    color: #FFFFFF !important;
+}
+}
+/* Discover My Story Button */
+
+a.button-link {
+    display: inline-block;
+    background-color: #252525;
+    color: white;
+    padding: 15px 30px;
+    margin: 20px 0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #252525;
+    transition: all 0.3s ease;
+}
+
+a.button-link:hover {
+    background-color: #526BFF;
+    border-color: #526BFF;
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(82, 107, 255, 0.25);
+}
+/* All Portfolio Links */
+
+.button-link {
+    display: inline-block;
+    background-color: #252525;
+    color: white;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button-link:hover {
+    background-color: #526BFF;
+    color: white;
+    transform: translateY(-3px);
+}

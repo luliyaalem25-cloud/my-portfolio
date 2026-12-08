@@ -3,6 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <title>My Media & Interests</title>
+
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <h1>My Media & Interests</h1>
@@ -30,6 +32,7 @@
 
     <audio controls>
       <source src="music1.ogg" type="audio/ogg" />
+      <source src="music1.mp3" type="audio/mpeg" />
       Your browser does not support audio.
     </audio>
 
@@ -40,7 +43,7 @@
     <h3>A Video from My Collection</h3>
 
     <video width="400" controls>
-      <source src="video1.mp4" type="video/mp4" />
+      <source src="./video1.mp4" type="video/mp4" />
       Your browser does not support video.
     </video>
 
@@ -73,23 +76,25 @@
     <h2>Useful Websites</h2>
 
     <p>
-      <a href="https://www.youtube.com/">Visit YouTube</a>
+      <a href="https://www.youtube.com/" class="button-link">Visit YouTube</a>
     </p>
 
     <p>
-      <a href="https://www.w3schools.com/html/">Learn HTML</a>
+      <a href="https://www.w3schools.com/html/" class="button-link"
+        >Learn HTML</a
+      >
     </p>
 
     <hr />
 
     <p>
-      <a href="index.html">Return to Home</a> |
-      <a href="about.html">About Me</a> |
-      <a href="contact.html">Contact Me</a>
+      <a href="index.html" class="button-link">Return to Home →</a>
+      <a href="about.html" class="button-link">About Me →</a>
+      <a href="contact.html" class="button-link">Contact Me →</a>
     </p>
-  </body>
 
-  <footer>
-    <p>&copy; 2026 Luliya Alem. Personal website.</p>
-  </footer>
+    <footer>
+      <p>&copy; 2026 Luliya Alem. Personal website.</p>
+    </footer>
+  </body>
 </html>
