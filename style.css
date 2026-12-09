@@ -1,4 +1,26 @@
-* {
+:root {
+    --primary-color: #252525;
+    --secondary-color: #526BFF;
+    --background-color: #FFFFFF;
+    --light-background: #EEEEEE;
+    --text-color: #666666;
+    --white-color: #FFFFFF;
+    --border-color: #DDDDDD;
+
+    --main-font: Arial, Helvetica, sans-serif;
+
+    --small-radius: 5px;
+    --medium-radius: 8px;
+    --large-radius: 12px;
+
+    --main-width: 1050px;
+
+    --main-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    --main-transition: all 0.3s ease;
+    --card-background: #FFFFFF;
+    --transition: all 0.3s ease;
+}* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -21,6 +43,9 @@ header {
     padding: 90px 8%;
     text-align: left;
     position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
 header::after {
@@ -200,11 +225,14 @@ video {
     max-width: 90%;
     margin: 30px auto;
     border-radius: 12px;
+   
 }
 
 audio {
     display: block;
     margin: 25px auto;
+    width: 100%;
+    max-width: 500px;
 }
 
 
@@ -320,61 +348,9 @@ footer p {
         padding-left: 20px;
         padding-right: 20px;
     }
-a.button-link {
-    display: inline-block !important;
-    background: #252525 !important;
-    color: #FFFFFF !important;
-    padding: 15px 30px;
-    margin: 15px 10px 15px 0;
-    border: 2px solid #252525;
-    border-radius: 6px;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: bold;
-    transition: all 0.3s ease;
-}
 
-a.button-link:hover {
-    background: #526BFF !important;
-    color: #FFFFFF !important;
-    border-color: #526BFF;
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(82, 107, 255, 0.25);
-}
 
-a.button-link.secondary {
-    background: transparent !important;
-    color: #252525 !important;
 }
-
-a.button-link.secondary:hover {
-    background: #252525 !important;
-    color: #FFFFFF !important;
-}
-}
-/* Discover My Story Button */
-
-a.button-link {
-    display: inline-block;
-    background-color: #252525;
-    color: white;
-    padding: 15px 30px;
-    margin: 20px 0;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-    border: 2px solid #252525;
-    transition: all 0.3s ease;
-}
-
-a.button-link:hover {
-    background-color: #526BFF;
-    border-color: #526BFF;
-    color: white;
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(82, 107, 255, 0.25);
-}
-/* All Portfolio Links */
 
 .button-link {
     display: inline-block;
@@ -392,4 +368,164 @@ a.button-link:hover {
     background-color: #526BFF;
     color: white;
     transform: translateY(-3px);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0 30px;
+  background-color: var(--card-background);
+  box-shadow: var(--main-shadow);
+}
+
+caption {
+  padding: 12px;
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 18px;
+}
+
+th,
+td {
+  padding: 13px;
+  border: 1px solid var(--border-color);
+  text-align: left;
+}
+
+th {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f1eeee;
+}
+
+tr:hover {
+  background-color: #f5e5e9;
+}
+
+progress {
+  width: 100%;
+  max-width: 450px;
+  height: 18px;
+  margin: 10px 0 25px;
+  accent-color: var(--primary-color);
+}
+
+
+body > img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform var(--transition);
+}
+
+body > img:hover {
+  transform: scale(1.02);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px rgba(128, 0, 32, 0.25);
+}
+
+a:focus,
+button:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
+li::marker {
+  color: var(--primary-color);
+}
+
+input:required,
+textarea:required {
+  border-left: 3px solid var(--primary-color);
+}
+
+.button-link,
+button {
+  transition: all var(--transition);
+}
+
+.button-link:hover,
+button:hover {
+  transform: translateY(-3px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  animation: fadeIn 0.7s ease;
+}
+
+@media screen and (max-width: 768px) {
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  th,
+  td {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  video,
+  audio {
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  table {
+    font-size: 13px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+  }
+
+  progress {
+    max-width: 100%;
+  }
+  .button-link {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+}
+}
+
+#fullname,
+#email,
+#phone,
+#website {
+    max-width: 100%;
+}
+
+#message {
+    min-height: 120px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
 }
